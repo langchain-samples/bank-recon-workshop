@@ -1,0 +1,99 @@
+recon_agent/reset.py
+  s_2b9be466afdcec::t_7e29a90a4d9eeb 1-80
+.gitignore
+  s_2b9be466afdcec::t_7e29a90a4d9eeb 1-14
+recon_agent/env.py
+  s_2b9be466afdcec::t_7e29a90a4d9eeb 1-34
+.env.example
+  s_2b9be466afdcec::t_7e29a90a4d9eeb 1-10
+notebooks/01_monitoring_and_governance.ipynb
+  s_2b9be466afdcec::t_7e29a90a4d9eeb 1-2216
+README.md
+  s_2b9be466afdcec::t_7e29a90a4d9eeb 1-69
+notebooks/02_evals_101.ipynb
+  s_2b9be466afdcec::t_7e29a90a4d9eeb 1-2112
+notebooks/03_evals_201.ipynb
+  s_2b9be466afdcec::t_7e29a90a4d9eeb 1-3664
+notebooks/01_monitoring_and_governance.py
+  s_2b9be466afdcec::t_01e3d7ed5d1f54 1-418
+notebooks/02_evals_101.py
+  s_2b9be466afdcec::t_46a220d36b9c40 1-401
+notebooks/03_evals_201.py
+  s_2b9be466afdcec::t_6bc5b3e9e595dc 1-503
+notebooks/img/recon_agent.html
+  s_2b9be466afdcec::t_80818536f85034 1-100
+pyproject.toml
+  s_2b9be466afdcec::t_86b74f497e8e7c 1-25
+recon_agent/agent.py
+  s_2b9be466afdcec::t_c9ccdaa51ae7fd 1-105
+recon_agent/config.py
+  s_2b9be466afdcec::t_c87a7bdfc3be13 1-33
+recon_agent/data.py
+  s_2b9be466afdcec::t_8898a83348a54a 1-238
+recon_agent/datasets.py
+  s_2b9be466afdcec::t_c171dd01d84757 1-76
+recon_agent/evals201.py
+  s_2b9be466afdcec::t_a4a665b2c0c24d 1-336
+recon_agent/evaluators.py
+  s_2b9be466afdcec::t_46e783bcb3a7ba 1-166
+recon_agent/judge_golden.json
+  s_2b9be466afdcec::t_62157091d66fe4 1-850
+recon_agent/monitoring.py
+  s_2b9be466afdcec::t_077a3e19ccb763 1-233
+recon_agent/notebook.py
+  s_2b9be466afdcec::t_db24a6bc67bf1e 1-282
+recon_agent/policies/001_match_tolerances.md
+  s_2b9be466afdcec::t_5f8c8822bd0cac 1-17
+recon_agent/policies/002_bank_fees.md
+  s_2b9be466afdcec::t_9a7df226beda58 1-14
+recon_agent/policies/003_approval_matrix.md
+  s_2b9be466afdcec::t_4d9be6353ba1e0 1-17
+recon_agent/policies/004_fx_differences.md
+  s_2b9be466afdcec::t_03922e5a19e3a8 1-15
+recon_agent/policies/005_duplicate_payments.md
+  s_2b9be466afdcec::t_0347e103e68093 1-14
+recon_agent/policies/006_partial_payments.md
+  s_2b9be466afdcec::t_224e82c59f66d6 1-13
+recon_agent/policies/007_multi_invoice.md
+  s_2b9be466afdcec::t_18309bec514e3b 1-14
+recon_agent/policies/008_unmatched.md
+  s_2b9be466afdcec::t_b04da9cf98b75d 1-14
+recon_agent/prompts.py
+  s_2b9be466afdcec::t_5e6cc0b57bd5c2 1-69
+recon_agent/report.py
+  s_2b9be466afdcec::t_f437f4192d3c04 1-145
+recon_agent/tools.py
+  s_2b9be466afdcec::t_df88d3b83fbffe 1-118
+recon_agent/traffic.py
+  s_2b9be466afdcec::t_a2819b85efddc1 1-52
+tests/conftest.py
+  s_2b9be466afdcec::t_cf8b39575d4983 1-6
+tests/test_recon_data.py
+  s_2b9be466afdcec::t_efa93b00bb130a 1-34
+tests/test_recon_evals201.py
+  s_2b9be466afdcec::t_bf84aef92c9c65 1-61
+tests/test_recon_evaluators.py
+  s_2b9be466afdcec::t_1db05087247d48 1-74
+tests/test_recon_monitoring.py
+  s_2b9be466afdcec::t_2d6e9b10711204 1-24
+tests/test_recon_tools.py
+  s_2b9be466afdcec::t_9e00092c8019db 1-69
+uv.lock
+  s_2b9be466afdcec::t_11e5a2465e5ebd 1-4570
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "820b2fe97c4d2026f54c151657d279a867c0b364",
+  "prompts": {},
+  "sessions": {
+    "s_2b9be466afdcec": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "33420bfe-9f8c-4152-b48a-9679da8a8d3e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ariel Herrera <ariel.herrera@langchain.dev>"
+    }
+  }
+}
