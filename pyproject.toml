@@ -1,0 +1,25 @@
+[project]
+name = "bank-recon-workshop"
+version = "0.1.0"
+description = "LangSmith workshops: monitoring, governance and evaluation for a bank reconciliation agent"
+requires-python = ">=3.11"
+dependencies = [
+    "agentevals>=0.0.9",
+    "langchain>=1.0",
+    "langchain-openai>=1.0",
+    "langsmith>=0.4",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "jupyterlab>=4",
+    "jupytext>=1.16",
+    "langgraph-cli[inmem]>=0.5.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

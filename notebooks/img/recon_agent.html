@@ -1,0 +1,100 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Reconciliation agent</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,600;1,400&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--d-ink:#1E1E1E;--d-pink:#FFF0EF;--d-yellow:#FFF6D5;--d-blue-bg:#E7F5FF;--d-green-bg:#EBFBEE;--d-mute:#5C6B7A}
+html,body{margin:0;background:#fff}
+svg{display:block;width:1500px;height:720px}
+.sk{font-family:"Inter Tight",system-ui,sans-serif}
+.mono{font-family:"Roboto Mono",ui-monospace,Menlo,monospace}
+</style></head><body>
+<svg viewBox="0 60 1500 720" role="img" aria-label="Reconciliation agent: a bank line goes into the agent, which uses ledger tools and, in the improved config, a policy tool, and returns a MatchResult traced in LangSmith">
+  <defs>
+    <marker id="a" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="13" markerHeight="13" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1 L10 6 L1 11" fill="none" stroke="var(--d-ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+
+  <!-- shapes -->
+  <g stroke="var(--d-ink)" stroke-width="1.6">
+    <rect x="30" y="290" width="240" height="150" rx="13" fill="#fff"/>
+    <rect x="465" y="80" width="190" height="96" rx="13" fill="var(--d-pink)"/>
+    <path d="M422 365 Q420 358 430 352 L548 284 Q560 278 572 284 L690 352 Q700 358 698 365 Q700 372 690 378 L572 446 Q560 452 548 446 L430 378 Q420 372 422 365Z" fill="var(--d-yellow)"/>
+    <rect x="805" y="255" width="270" height="220" rx="13" fill="var(--d-pink)"/>
+    <rect x="1170" y="290" width="300" height="150" rx="20" fill="var(--d-blue-bg)"/>
+    <rect x="250" y="545" width="470" height="210" fill="var(--d-blue-bg)" stroke="#9AA5B1" stroke-width="1.2"/>
+    <rect x="760" y="545" width="420" height="210" fill="var(--d-green-bg)" stroke="#9AA5B1" stroke-width="1.6" stroke-dasharray="9 7"/>
+    <rect x="440" y="598" width="255" height="130" rx="22" fill="#fff"/>
+    <rect x="950" y="598" width="205" height="130" rx="22" fill="#fff"/>
+  </g>
+
+  <!-- database cylinder -->
+  <g fill="#fff" stroke="var(--d-ink)" stroke-width="1.8">
+    <path d="M300 620 V690 C300 705 380 705 380 690 V620"/>
+    <ellipse cx="340" cy="620" rx="40" ry="12"/>
+    <path d="M300 643 C300 656 380 656 380 643 M300 666 C300 679 380 679 380 666" fill="none"/>
+  </g>
+  <!-- stacked policy docs -->
+  <g fill="#fff" stroke="var(--d-ink)" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M828 608 H874 L890 624 V696 H828Z"/>
+    <path d="M816 618 H862 L878 634 V706 H816Z"/>
+    <path d="M804 628 H850 L866 644 V716 H804Z"/>
+    <path d="M850 628 V644 H866" fill="none"/>
+    <path d="M816 664 H852 M816 678 H852 M816 692 H842" fill="none" stroke-width="1.4"/>
+  </g>
+
+  <!-- text -->
+  <g class="sk" font-size="20" fill="var(--d-ink)" text-anchor="middle">
+    <text x="150" y="328" font-weight="600">Bank line</text>
+    <text x="560" y="122">System prompt</text>
+    <text x="560" y="358" font-weight="600">Reconciliation</text>
+    <text x="560" y="383" font-weight="600">Agent</text>
+    <text x="940" y="292" font-weight="600">MatchResult</text>
+    <text x="1320" y="328" font-weight="600">LangSmith trace</text>
+    <text x="340" y="738" font-size="14" class="mono" fill="var(--d-mute)">ledger + vendors</text>
+    <text x="840" y="742" font-size="14" class="mono" fill="var(--d-mute)">8 policy docs</text>
+    <g text-anchor="start">
+      <text x="266" y="578" font-size="21">Ledger tools <tspan font-size="15" fill="var(--d-mute)">· SQLite</tspan></text>
+      <text x="776" y="578" font-size="21">Policy tool <tspan font-size="15" font-style="italic" fill="var(--d-mute)">· improved config only</tspan></text>
+    </g>
+  </g>
+  <g class="mono" font-size="14" fill="var(--d-ink)" text-anchor="middle">
+    <text x="150" y="364">date</text>
+    <text x="150" y="389">amount</text>
+    <text x="150" y="414">description</text>
+    <text x="560" y="150" fill="var(--d-mute)">Prompt Hub v1 · v2</text>
+    <text x="560" y="412" font-size="13" fill="var(--d-mute)">gpt-5.6-luna</text>
+  </g>
+  <g class="mono" font-size="14.5" fill="var(--d-ink)">
+    <text x="466" y="652">lookup_vendor()</text>
+    <text x="466" y="690">search_ledger()</text>
+    <text x="974" y="670">search_policy()</text>
+    <text x="830" y="326">match_ids</text>
+    <text x="830" y="352">match_type</text>
+    <text x="830" y="378">exception_code</text>
+    <text x="830" y="404">needs_approval</text>
+    <text x="830" y="430">policy_ids_cited</text>
+    <text x="830" y="456">reason</text>
+    <text x="1194" y="364">+ bank_amount</text>
+    <text x="1194" y="389">+ matched_total</text>
+    <text x="1194" y="414">+ tool_calls</text>
+  </g>
+
+  <!-- arrows -->
+  <g fill="none" stroke="var(--d-ink)" stroke-width="2" stroke-linecap="round">
+    <path d="M276 365 H412" marker-end="url(#a)"/>
+    <path d="M706 365 H797" marker-end="url(#a)"/>
+    <path d="M1081 365 H1162" marker-end="url(#a)"/>
+    <path d="M470 538 C462 500 470 470 505 440" marker-end="url(#a)"/>
+    <path d="M840 538 C810 470 750 425 685 402" marker-end="url(#a)"/>
+    <g stroke-dasharray="0.1 8" stroke-width="3">
+      <path d="M560 184 V268" marker-end="url(#a)"/>
+      <path d="M535 452 C545 485 560 510 575 538" marker-end="url(#a)"/>
+      <path d="M645 432 C700 470 750 500 790 538" marker-end="url(#a)"/>
+    </g>
+  </g>
+  <g class="sk" font-size="14" fill="var(--d-mute)" font-style="italic">
+    <text x="586" y="500">tool calls</text>
+    <text x="370" y="500">results</text>
+  </g>
+</svg>
+</body></html>

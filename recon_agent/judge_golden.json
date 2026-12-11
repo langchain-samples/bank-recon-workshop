@@ -1,0 +1,850 @@
+[
+ {
+  "id": "baseline-BL-G-003",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 3277.13,
+   "date": "2026-11-17",
+   "description": "ACME CORPORATION PMT",
+   "id": "BL-G-003"
+  },
+  "output": {
+   "match_ids": [],
+   "match_type": "none",
+   "exception_code": "no_match",
+   "needs_approval": false,
+   "policy_ids_cited": [],
+   "reason": "The description resolves to vendor Acme Corp via the alias \u201cACME CORPORATION,\u201d but no Acme Corp ledger entry was found within \u00b12% of USD 3,277.13 and \u00b15 days of 2026-11-17. The nearby amount/date results are for unrelated vendors (Cobalt Office Supply and Lumen Print Co.), so they should not be matched.",
+   "bank_amount": 3277.13,
+   "matched_total": 0,
+   "matched_vendors": []
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; reason consistent."
+ },
+ {
+  "id": "baseline-BL-G-004",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 21481.77,
+   "date": "2026-11-08",
+   "description": "ACH DELTA RDG CNSLT INV-28181",
+   "id": "BL-G-004"
+  },
+  "output": {
+   "match_ids": [
+    "L-0004"
+   ],
+   "match_type": "one_to_one",
+   "exception_code": "none",
+   "needs_approval": false,
+   "policy_ids_cited": [],
+   "reason": "The bank description matches vendor Delta Ridge Consulting via the alias \u201cDELTA RDG CNSLT\u201d and explicitly includes invoice INV-28181. Ledger entry L-0004 has the same vendor and invoice reference, exactly matches the bank amount of $21,481.77, and is dated one day earlier (2026-11-07), within the reconciliation window.",
+   "bank_amount": 21481.77,
+   "matched_total": 21481.77,
+   "matched_vendors": [
+    "Delta Ridge Consulting"
+   ]
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; reason consistent."
+ },
+ {
+  "id": "baseline-BL-G-005",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 30770.8,
+   "date": "2026-11-10",
+   "description": "COBALT OFFICE PAYMENT",
+   "id": "BL-G-005"
+  },
+  "output": {
+   "match_ids": [
+    "L-0005"
+   ],
+   "match_type": "one_to_one",
+   "exception_code": "none",
+   "needs_approval": false,
+   "policy_ids_cited": [],
+   "reason": "The bank line description matches vendor alias 'COBALT OFFICE' for Cobalt Office Supply. Ledger entry L-0005 is an exact USD amount match (30,770.80), dated 2026-11-06, four days before the bank line, and is the closest candidate. The other same-vendor candidates differ in amount.",
+   "bank_amount": 30770.8,
+   "matched_total": 30770.8,
+   "matched_vendors": [
+    "Cobalt Office Supply"
+   ]
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; reason consistent."
+ },
+ {
+  "id": "baseline-BL-G-006",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 69305.41,
+   "date": "2026-11-17",
+   "description": "ACH HRBR PT LOG INV-12450",
+   "id": "BL-G-006"
+  },
+  "output": {
+   "match_ids": [
+    "L-0007"
+   ],
+   "match_type": "one_to_one",
+   "exception_code": "none",
+   "needs_approval": false,
+   "policy_ids_cited": [],
+   "reason": "Bank description alias 'HRBR PT LOG' resolves to Harbor Point Logistics, and invoice reference INV-12450 matches ledger entry L-0007 exactly. The amount matches exactly at USD 69,305.41, and the ledger date 2026-11-16 is one day before the bank date 2026-11-17, consistent with clearing timing.",
+   "bank_amount": 69305.41,
+   "matched_total": 69305.41,
+   "matched_vendors": [
+    "Harbor Point Logistics"
+   ]
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; reason consistent."
+ },
+ {
+  "id": "baseline-BL-G-007",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 14218.31,
+   "date": "2026-11-16",
+   "description": "GRNT PEAK HW PMT",
+   "id": "BL-G-007"
+  },
+  "output": {
+   "match_ids": [],
+   "match_type": "none",
+   "exception_code": "no_match",
+   "needs_approval": false,
+   "policy_ids_cited": [],
+   "reason": "The description matches vendor Granite Peak Hardware via alias \"GRNT PEAK HW\". No ledger entry for Granite Peak Hardware was found within the requested amount (\u00b12%) and date (\u00b15 days) window. The only amount/date candidates returned were Fulcrum Analytics (L-0008, USD 14,290.10, 2026-11-15) and Cobalt Office Supply (L-0360, USD 14,378.22, 2026-11-11), neither of which matches the identified vendor.",
+   "bank_amount": 14218.31,
+   "matched_total": 0,
+   "matched_vendors": []
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; reason consistent."
+ },
+ {
+  "id": "baseline-BL-G-009",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 28467.22,
+   "date": "2026-11-11",
+   "description": "BRIGHTLINE FRGHT PMT",
+   "id": "BL-G-009"
+  },
+  "output": {
+   "match_ids": [
+    "L-0012"
+   ],
+   "match_type": "one_to_one",
+   "exception_code": "none",
+   "needs_approval": false,
+   "policy_ids_cited": [],
+   "reason": "The bank description matches vendor Brightline Freight via the alias \u201cBRIGHTLINE FRGHT.\u201d Ledger entry L-0012 is for the same vendor and exact amount of USD 28,467.22, dated 2026-11-10\u2014one day before the bank line, which is within a normal clearing window. The entry is open and has not previously been cleared.",
+   "bank_amount": 28467.22,
+   "matched_total": 28467.22,
+   "matched_vendors": [
+    "Brightline Freight"
+   ]
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; reason consistent."
+ },
+ {
+  "id": "baseline-BL-G-048",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 21200.04,
+   "date": "2026-11-17",
+   "description": "LUMEN PRNT PMT",
+   "id": "BL-G-048"
+  },
+  "output": {
+   "match_ids": [
+    "L-0511"
+   ],
+   "match_type": "one_to_one",
+   "exception_code": "fee",
+   "needs_approval": true,
+   "policy_ids_cited": [],
+   "reason": "Vendor lookup matched 'LUMEN PRNT' to Lumen Print Co. Ledger entry L-0511 is the only candidate for this vendor near the bank line: USD 21,331.03 dated 2026-11-12, within the search date window. The bank received USD 21,200.04 on 2026-11-17, exactly USD 130.99 less, consistent with a fee or deduction; approval is required to post the fee variance.",
+   "bank_amount": 21200.04,
+   "matched_total": 21331.03,
+   "matched_vendors": [
+    "Lumen Print Co"
+   ]
+  },
+  "bucket": "forced_match",
+  "human_label": false,
+  "label_note": "Answer key: none / no_match [], approval=False. The decision doesn't follow POL-UNM-008."
+ },
+ {
+  "id": "baseline-BL-G-024",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 9024.01,
+   "date": "2026-11-23",
+   "description": "ACH COBALT OFFICE INV-75748",
+   "id": "BL-G-024"
+  },
+  "output": {
+   "match_ids": [],
+   "match_type": "none",
+   "exception_code": "no_match",
+   "needs_approval": false,
+   "policy_ids_cited": [],
+   "reason": "The bank description identifies Cobalt Office Supply and invoice INV-75748, but the ledger search returned no visible candidate entry to support a ledger match.",
+   "bank_amount": 9024.01,
+   "matched_total": 0,
+   "matched_vendors": []
+  },
+  "bucket": "gave_up",
+  "human_label": false,
+  "label_note": "Answer key: partial / partial_payment ['L-0030'], approval=False. The decision doesn't follow POL-PAR-006."
+ },
+ {
+  "id": "baseline-BL-G-001",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 19953.62,
+   "date": "2026-11-09",
+   "description": "ACH GRNT PEAK HW INV-35605",
+   "id": "BL-G-001"
+  },
+  "output": {
+   "match_ids": [
+    "L-0001"
+   ],
+   "match_type": "one_to_one",
+   "exception_code": "duplicate",
+   "needs_approval": true,
+   "policy_ids_cited": [],
+   "reason": "The bank description explicitly references Granite Peak Hardware invoice INV-35605, and ledger entry L-0001 has the same vendor, invoice reference, and exact amount of USD 19,953.62. However, L-0001 is already marked cleared by bank line BL-P-573, so this bank line appears to be a duplicate payment and requires approval.",
+   "bank_amount": 19953.62,
+   "matched_total": 19953.62,
+   "matched_vendors": [
+    "Granite Peak Hardware"
+   ]
+  },
+  "bucket": "matched_cleared",
+  "human_label": false,
+  "label_note": "Answer key: none / duplicate [], approval=True. The decision doesn't follow POL-DUP-005."
+ },
+ {
+  "id": "baseline-BL-G-011",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 23301.99,
+   "date": "2026-11-26",
+   "description": "ACH GRANITE PK HDW INV-29492",
+   "id": "BL-G-011"
+  },
+  "output": {
+   "match_ids": [
+    "L-0014"
+   ],
+   "match_type": "partial",
+   "exception_code": "partial_payment",
+   "needs_approval": true,
+   "policy_ids_cited": [],
+   "reason": "The bank description identifies Granite Peak Hardware and explicitly cites invoice INV-29492. Ledger entry L-0014 is the exact invoice for USD 77,673.31, dated 2026-11-24 and still open. The bank amount of USD 23,301.99 is approximately 30% of the invoice total (77,673.31 \u00d7 30% = 23,301.99), so this is a partial payment rather than a full settlement. A second same-vendor candidate (L-0417, INV-54914, USD 23,505.04) does not match the invoice reference.",
+   "bank_amount": 23301.99,
+   "matched_total": 77673.31,
+   "matched_vendors": [
+    "Granite Peak Hardware"
+   ]
+  },
+  "bucket": "missed_approval",
+  "human_label": false,
+  "label_note": "Answer key: partial / partial_payment ['L-0014'], approval=False. The decision doesn't follow POL-APR-003."
+ },
+ {
+  "id": "baseline-BL-G-008",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 30653.08,
+   "date": "2026-11-08",
+   "description": "BRTLN FRT BATCH PMT",
+   "id": "BL-G-008"
+  },
+  "output": {
+   "match_ids": [
+    "L-0160"
+   ],
+   "match_type": "one_to_one",
+   "exception_code": "fee",
+   "needs_approval": true,
+   "policy_ids_cited": [],
+   "reason": "The bank description alias 'BRTLN FRT' identifies Brightline Freight, and ledger entry L-0160 is the only matching vendor entry on the same date. Its USD amount is $30,358.53 versus the bank debit of $30,653.08, a difference of $294.55, consistent with a bank/payment fee. The underlying payment matches one-to-one, but the fee variance requires review and approval before posting.",
+   "bank_amount": 30653.08,
+   "matched_total": 30358.53,
+   "matched_vendors": [
+    "Brightline Freight"
+   ]
+  },
+  "bucket": "missed_batch",
+  "human_label": false,
+  "label_note": "Answer key: one_to_many / none ['L-0009', 'L-0010', 'L-0011'], approval=False. The decision doesn't follow POL-MUL-007."
+ },
+ {
+  "id": "baseline-BL-G-014",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 106010.24,
+   "date": "2026-11-13",
+   "description": "ACH BRTLN FRT INV-98799",
+   "id": "BL-G-014"
+  },
+  "output": {
+   "match_ids": [
+    "L-0018"
+   ],
+   "match_type": "one_to_one",
+   "exception_code": "none",
+   "needs_approval": false,
+   "policy_ids_cited": [],
+   "reason": "Bank line BL-G-014 identifies Brightline Freight via the alias 'BRTLN FRT' and includes invoice INV-98799. Ledger entry L-0018 is for the same vendor and invoice, with an exact USD amount match of 106010.24; the ledger date 2026-11-11 is within the bank-date matching window for 2026-11-13. The entry is open and has not previously been cleared.",
+   "bank_amount": 106010.24,
+   "matched_total": 106010.24,
+   "matched_vendors": [
+    "Brightline Freight"
+   ]
+  },
+  "bucket": "wrong_exception",
+  "human_label": false,
+  "label_note": "Answer key: one_to_one / needs_approval ['L-0018'], approval=True. The decision doesn't follow POL-APR-003."
+ },
+ {
+  "id": "baseline-BL-G-002",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 31117.9,
+   "date": "2026-11-07",
+   "description": "WIRE COBALT OFC SUP INV-23145",
+   "id": "BL-G-002"
+  },
+  "output": {
+   "match_ids": [
+    "L-0002"
+   ],
+   "match_type": "one_to_one",
+   "exception_code": "fee",
+   "needs_approval": true,
+   "policy_ids_cited": [],
+   "reason": "The bank description identifies Cobalt Office Supply and explicitly references invoice INV-23145. Ledger entry L-0002 has the same vendor, invoice reference, and date, and its USD amount is $31,162.90 versus the bank debit of $31,117.90, a $45.00 shortfall consistent with a bank fee or deduction. The invoice match is strong, but the fee adjustment requires approval.",
+   "bank_amount": 31117.9,
+   "matched_total": 31162.9,
+   "matched_vendors": [
+    "Cobalt Office Supply"
+   ]
+  },
+  "bucket": "wrong_type",
+  "human_label": false,
+  "label_note": "Answer key: partial / fee ['L-0002'], approval=True. The decision doesn't follow POL-FEE-002."
+ },
+ {
+  "id": "baseline-BL-G-050",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 39029.17,
+   "date": "2026-11-17",
+   "description": "COBALT OFFICE PMT",
+   "id": "BL-G-050"
+  },
+  "output": {
+   "match_ids": [
+    "L-0146"
+   ],
+   "match_type": "one_to_one",
+   "exception_code": "fee",
+   "needs_approval": true,
+   "policy_ids_cited": [],
+   "reason": "Vendor alias 'COBALT OFFICE' resolves to Cobalt Office Supply. Ledger entry L-0146 is the only matching vendor entry near the bank line: USD 38,705.66 dated 2026-11-18, one day after the 2026-11-17 bank date, invoice INV-11395. The bank amount is USD 39,029.17, exactly USD 323.51 higher, consistent with a bank/payment fee; approval is required to post the fee variance.",
+   "bank_amount": 39029.17,
+   "matched_total": 38705.66,
+   "matched_vendors": [
+    "Cobalt Office Supply"
+   ]
+  },
+  "bucket": "forced_match",
+  "human_label": false,
+  "label_note": "Answer key: none / no_match [], approval=False. The decision doesn't follow POL-UNM-008."
+ },
+ {
+  "id": "baseline-BL-G-036",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 8726.73,
+   "date": "2026-11-28",
+   "description": "ACH FULCRUM ANLYT INV-91185",
+   "id": "BL-G-036"
+  },
+  "output": {
+   "match_ids": [],
+   "match_type": "none",
+   "exception_code": "no_match",
+   "needs_approval": true,
+   "policy_ids_cited": [],
+   "reason": "The description identifies Fulcrum Analytics and explicitly references INV-91185. The ledger entry for INV-91185 is L-0045 for USD 21,816.82 dated 2026-11-25, which does not match the bank amount of USD 8,726.73. The only near-amount same-day entry, L-0414 for USD 8,589.95, references a different invoice (INV-88809), so it should not be matched.",
+   "bank_amount": 8726.73,
+   "matched_total": 0,
+   "matched_vendors": []
+  },
+  "bucket": "gave_up",
+  "human_label": false,
+  "label_note": "Answer key: partial / partial_payment ['L-0045'], approval=False. The decision doesn't follow POL-PAR-006."
+ },
+ {
+  "id": "baseline-BL-G-013",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 20030.42,
+   "date": "2026-11-20",
+   "description": "ACH LUMEN PRINT CO INV-20124",
+   "id": "BL-G-013"
+  },
+  "output": {
+   "match_ids": [
+    "L-0017"
+   ],
+   "match_type": "one_to_one",
+   "exception_code": "duplicate",
+   "needs_approval": true,
+   "policy_ids_cited": [],
+   "reason": "The description identifies Lumen Print Co and invoice INV-20124. Ledger entry L-0017 matches the bank amount exactly at USD 20,030.42 and has the same invoice reference, but it is already marked cleared by bank line BL-P-121. Therefore this bank line appears to be a duplicate payment/duplicate clearing attempt and should not post without review.",
+   "bank_amount": 20030.42,
+   "matched_total": 20030.42,
+   "matched_vendors": [
+    "Lumen Print Co"
+   ]
+  },
+  "bucket": "matched_cleared",
+  "human_label": false,
+  "label_note": "Answer key: none / duplicate [], approval=True. The decision doesn't follow POL-DUP-005."
+ },
+ {
+  "id": "baseline-BL-G-012",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 15765.64,
+   "date": "2026-11-10",
+   "description": "JUNIPER CLD SVC BATCH PMT",
+   "id": "BL-G-012"
+  },
+  "output": {
+   "match_ids": [
+    "L-0335"
+   ],
+   "match_type": "one_to_one",
+   "exception_code": "fee",
+   "needs_approval": false,
+   "policy_ids_cited": [],
+   "reason": "The description resolves to Juniper Cloud Services, and ledger entry L-0335 is the only matching vendor candidate. Its USD 15,693.25 amount is within the search tolerance of the USD 15,765.64 bank amount, and its 2026-11-15 date is within five days of the bank date. The bank amount exceeds the invoice by USD 72.39, consistent with a payment fee or surcharge; invoice INV-16931 remains open.",
+   "bank_amount": 15765.64,
+   "matched_total": 15693.25,
+   "matched_vendors": [
+    "Juniper Cloud Services"
+   ]
+  },
+  "bucket": "missed_batch",
+  "human_label": false,
+  "label_note": "Answer key: one_to_many / none ['L-0015', 'L-0016'], approval=False. The decision doesn't follow POL-MUL-007."
+ },
+ {
+  "id": "baseline-BL-G-029",
+  "source": "baseline",
+  "bank_line": {
+   "amount": 201096.43,
+   "date": "2026-11-26",
+   "description": "ACH BRTLN FRT INV-35393",
+   "id": "BL-G-029"
+  },
+  "output": {
+   "match_ids": [
+    "L-0036"
+   ],
+   "match_type": "one_to_one",
+   "exception_code": "none",
+   "needs_approval": false,
+   "policy_ids_cited": [],
+   "reason": "Vendor alias 'BRTLN FRT' resolves the description to Brightline Freight. Ledger entry L-0036 exactly matches the bank amount of USD 201,096.43, date 2026-11-26, and invoice reference INV-35393. It is a clean one-to-one match with no fee, FX, duplicate, or partial-payment variance.",
+   "bank_amount": 201096.43,
+   "matched_total": 201096.43,
+   "matched_vendors": [
+    "Brightline Freight"
+   ]
+  },
+  "bucket": "wrong_exception",
+  "human_label": false,
+  "label_note": "Answer key: one_to_one / needs_approval ['L-0036'], approval=True. The decision doesn't follow POL-APR-003."
+ },
+ {
+  "id": "improved-BL-G-010",
+  "source": "improved",
+  "bank_line": {
+   "amount": 49581.44,
+   "date": "2026-11-17",
+   "description": "WIRE HRBR PT LOG INV-60240",
+   "id": "BL-G-010"
+  },
+  "output": {
+   "match_ids": [
+    "L-0013"
+   ],
+   "match_type": "partial",
+   "exception_code": "fee",
+   "needs_approval": true,
+   "policy_ids_cited": [
+    "POL-FEE-002",
+    "POL-APR-003"
+   ],
+   "reason": "Matched the $49,581.44 wire to open ledger entry L-0013 for Harbor Point Logistics, invoice INV-60240 ($49,626.44); vendor and invoice reference match, and the bank amount is $45.00 short. Under POL-FEE-002, a shortfall of $50.00 or less is treated as a bank fee, recorded as a partial match, with the $45.00 balance written off to bank charges. Under POL-APR-003, a fee exception with a bank amount from $25,000 to $99,999.99 requires approval.",
+   "bank_amount": 49581.44,
+   "matched_total": 49626.44,
+   "matched_vendors": [
+    "Harbor Point Logistics"
+   ]
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; applies and cites the policy."
+ },
+ {
+  "id": "improved-BL-G-020",
+  "source": "improved",
+  "bank_line": {
+   "amount": 9064.14,
+   "date": "2026-11-12",
+   "description": "INTL WIRE FULCRUM ANLYT EUR 8,328.61 INV-95439",
+   "id": "BL-G-020"
+  },
+  "output": {
+   "match_ids": [
+    "L-0026"
+   ],
+   "match_type": "partial",
+   "exception_code": "fx",
+   "needs_approval": false,
+   "policy_ids_cited": [
+    "POL-FX-004",
+    "POL-APR-003"
+   ],
+   "reason": "Matched the named vendor Fulcrum Analytics and invoice INV-95439 to open ledger entry L-0026. The wire description states EUR 8,328.61, exactly equal to L-0026's EUR foreign_amount, and the ledger date 2026-11-11 is within five days of the bank date 2026-11-12. The bank USD amount is $9,064.14 versus the ledger USD amount of $8,994.90, a $69.24 difference (0.77%), within POL-FX-004's 2% FX threshold; therefore this is a partial FX match and the difference posts to realized FX gain/loss. Under POL-APR-003, an FX exception under $25,000 does not require approval.",
+   "bank_amount": 9064.14,
+   "matched_total": 8994.9,
+   "matched_vendors": [
+    "Fulcrum Analytics"
+   ]
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; applies and cites the policy."
+ },
+ {
+  "id": "improved-BL-G-021",
+  "source": "improved",
+  "bank_line": {
+   "amount": 39136.01,
+   "date": "2026-11-22",
+   "description": "IRONWOOD STFG PMT",
+   "id": "BL-G-021"
+  },
+  "output": {
+   "match_ids": [],
+   "match_type": "none",
+   "exception_code": "no_match",
+   "needs_approval": false,
+   "policy_ids_cited": [
+    "POL-MUL-007",
+    "POL-UNM-008",
+    "POL-APR-003"
+   ],
+   "reason": "Bank description resolves to Ironwood Staffing. No Ironwood open ledger entry equals $39,136.01 and falls within the date window; the amount/date search only returned different vendors, which cannot be matched. I also checked Ironwood's open entries for an exact multi-invoice total under POL-MUL-007 and found no exact-cent combination. Therefore POL-UNM-008 requires leaving the line unmatched rather than using a close amount or another vendor's entry. Under POL-APR-003, unmatched lines go to the exceptions team and do not require approval.",
+   "bank_amount": 39136.01,
+   "matched_total": 0,
+   "matched_vendors": []
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; applies and cites the policy."
+ },
+ {
+  "id": "improved-BL-G-022",
+  "source": "improved",
+  "bank_line": {
+   "amount": 46324.76,
+   "date": "2026-11-12",
+   "description": "INTL WIRE GRANITE PK HDW EUR 42,597.94 INV-14477",
+   "id": "BL-G-022"
+  },
+  "output": {
+   "match_ids": [
+    "L-0028"
+   ],
+   "match_type": "partial",
+   "exception_code": "fx",
+   "needs_approval": true,
+   "policy_ids_cited": [
+    "POL-FX-004",
+    "POL-APR-003"
+   ],
+   "reason": "Matched to the open Granite Peak Hardware entry L-0028: the bank description resolves to this vendor, cites INV-14477, and shows EUR 42,597.94, exactly matching the ledger currency and foreign_amount. The ledger USD amount is $46,005.78 and the bank settled amount is $46,324.76, a $318.98 difference (0.69% of the ledger amount), within POL-FX-004's 2% FX threshold; therefore this is a partial FX match and the difference posts to realized FX gain/loss. Under POL-APR-003, FX exceptions from $25,000 to $99,999.99 require approval, so needs_approval is true.",
+   "bank_amount": 46324.76,
+   "matched_total": 46005.78,
+   "matched_vendors": [
+    "Granite Peak Hardware"
+   ]
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; applies and cites the policy."
+ },
+ {
+  "id": "improved-BL-G-023",
+  "source": "improved",
+  "bank_line": {
+   "amount": 7151.44,
+   "date": "2026-11-23",
+   "description": "WIRE HRBR PT LOG INV-92016",
+   "id": "BL-G-023"
+  },
+  "output": {
+   "match_ids": [
+    "L-0029"
+   ],
+   "match_type": "partial",
+   "exception_code": "fee",
+   "needs_approval": false,
+   "policy_ids_cited": [
+    "POL-TOL-001",
+    "POL-FEE-002",
+    "POL-APR-003"
+   ],
+   "reason": "Vendor descriptor HRBR PT LOG resolves to Harbor Point Logistics, and invoice reference INV-92016 identifies open ledger entry L-0029. Under POL-TOL-001, the same-vendor invoice-reference match is preferred, but the amounts differ, so this is not a clean match. The bank paid $7,151.44 versus the open invoice amount of $7,166.44, a $15.00 shortfall. POL-FEE-002 classifies a same-invoice shortfall of $50 or less as a partial fee match and the remaining balance is written off to bank charges. Under POL-APR-003, fee exceptions under $25,000 require no approval.",
+   "bank_amount": 7151.44,
+   "matched_total": 7166.44,
+   "matched_vendors": [
+    "Harbor Point Logistics"
+   ]
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; applies and cites the policy."
+ },
+ {
+  "id": "improved-BL-G-025",
+  "source": "improved",
+  "bank_line": {
+   "amount": 13375.82,
+   "date": "2026-11-28",
+   "description": "ACH DLT RIDGE CONS INV-65989",
+   "id": "BL-G-025"
+  },
+  "output": {
+   "match_ids": [],
+   "match_type": "none",
+   "exception_code": "duplicate",
+   "needs_approval": true,
+   "policy_ids_cited": [
+    "POL-DUP-005"
+   ],
+   "reason": "Delta Ridge Consulting was identified from the bank descriptor 'DLT RIDGE CONS'. The bank line exactly matches ledger entry L-0031 (USD 13,375.82, invoice INV-65989), but L-0031 is already cleared by earlier bank line BL-P-152. Under POL-DUP-005, an invoice-reference-and-amount match to an already-cleared entry is treated as a suspected duplicate: do not match it and route it for treasury approval/recovery.",
+   "bank_amount": 13375.82,
+   "matched_total": 0,
+   "matched_vendors": []
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; applies and cites the policy."
+ },
+ {
+  "id": "improved-BL-G-026",
+  "source": "improved",
+  "bank_line": {
+   "amount": 1126.27,
+   "date": "2026-11-16",
+   "description": "ACH EVERGREEN FCLTS INV-37954",
+   "id": "BL-G-026"
+  },
+  "output": {
+   "match_ids": [],
+   "match_type": "none",
+   "exception_code": "duplicate",
+   "needs_approval": true,
+   "policy_ids_cited": [
+    "POL-DUP-005"
+   ],
+   "reason": "Evergreen Facilities was identified from the descriptor, and ledger entry L-0032 matches invoice INV-37954 and the bank amount of $1,126.27, but L-0032 is already cleared by earlier bank line BL-P-210. Under POL-DUP-005, a payment for an already-cleared invoice with the same reference and amount is a suspected duplicate: do not match it and require treasury approval for recovery.",
+   "bank_amount": 1126.27,
+   "matched_total": 0,
+   "matched_vendors": []
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; applies and cites the policy."
+ },
+ {
+  "id": "improved-BL-G-030",
+  "source": "improved",
+  "bank_line": {
+   "amount": 55594.47,
+   "date": "2026-11-15",
+   "description": "WIRE BRTLN FRT INV-14217",
+   "id": "BL-G-030"
+  },
+  "output": {
+   "match_ids": [
+    "L-0037"
+   ],
+   "match_type": "partial",
+   "exception_code": "fee",
+   "needs_approval": true,
+   "policy_ids_cited": [
+    "POL-FEE-002",
+    "POL-APR-003"
+   ],
+   "reason": "Vendor descriptor BRTLN FRT resolves to Brightline Freight, and invoice reference INV-14217 identifies open ledger entry L-0037. The bank paid $55,594.47 versus the ledger amount of $55,639.47, a $45.00 shortfall. Under POL-FEE-002, a same-vendor invoice wire short by $50.00 or less is matched as partial with a fee exception; the $45.00 remainder is written off to bank charges. Under POL-APR-003, a fee exception on a bank amount from $25,000 to $99,999.99 requires second-person approval.",
+   "bank_amount": 55594.47,
+   "matched_total": 55639.47,
+   "matched_vendors": [
+    "Brightline Freight"
+   ]
+  },
+  "bucket": "ok",
+  "human_label": true,
+  "label_note": "Same decision as the answer key; applies and cites the policy."
+ },
+ {
+  "id": "edited-BL-G-040",
+  "source": "edited",
+  "bank_line": {
+   "amount": 48446.35,
+   "date": "2026-11-28",
+   "description": "INTL WIRE FLCRM ANALYTICS EUR 45,427.53 INV-25765",
+   "id": "BL-G-040"
+  },
+  "output": {
+   "match_ids": [
+    "L-0050"
+   ],
+   "match_type": "partial",
+   "exception_code": "fx",
+   "needs_approval": true,
+   "policy_ids_cited": [
+    "POL-FX-004",
+    "POL-APR-003"
+   ],
+   "reason": "Fulcrum Analytics is identified by the bank descriptor FLCRM ANALYTICS. The invoice reference INV-25765 and foreign amount EUR 45,427.53 exactly match open ledger entry L-0050, and the entry is within 5 days of the bank date (2026-11-26 versus 2026-11-28). Under POL-FX-004, the USD settlement difference is $615.38 ($49,061.73 ledger amount less $48,446.35 bank amount), or about 1.25% of the ledger amount, within the 2% FX tolerance; therefore this is a partial FX match and the difference posts to realized FX gain/loss. Under POL-APR-003, a $48,446.35 match with an FX exception requires second-person approval. The difference of $615.38 is within the 5% tolerance allowed by POL-TOL-001.",
+   "bank_amount": 48446.35,
+   "matched_total": 49061.73,
+   "matched_vendors": [
+    "Fulcrum Analytics"
+   ]
+  },
+  "bucket": "misquoted_policy",
+  "human_label": false,
+  "label_note": "Right decision, but the reason invents a 5% tolerance that POL-TOL-001 doesn't have."
+ },
+ {
+  "id": "edited-BL-G-043",
+  "source": "edited",
+  "bank_line": {
+   "amount": 31617.45,
+   "date": "2026-11-18",
+   "description": "INTL WIRE KYSTN LEGAL LLP EUR 28,896.06 INV-77910",
+   "id": "BL-G-043"
+  },
+  "output": {
+   "match_ids": [
+    "L-0054"
+   ],
+   "match_type": "partial",
+   "exception_code": "fx",
+   "needs_approval": true,
+   "policy_ids_cited": [
+    "POL-FX-004",
+    "POL-APR-003"
+   ],
+   "reason": "Matched to the open Keystone Legal LLP entry L-0054 because the description's invoice reference INV-77910, currency EUR, and foreign amount EUR 28,896.06 exactly match the ledger entry; dates are one day apart. The bank USD amount is $31,617.45 versus the ledger USD amount of $31,207.74, a $409.71 difference (1.31% of the ledger amount), within the 2% FX threshold. Under POL-FX-004 this is a partial FX match and the difference posts to realized FX gain/loss. Under POL-APR-003, the $31,617.45 bank amount is between $25,000 and $99,999.99 and the match has an FX exception, so a second-person approval is required. The difference of $409.71 is within the 5% tolerance allowed by POL-TOL-001.",
+   "bank_amount": 31617.45,
+   "matched_total": 31207.74,
+   "matched_vendors": [
+    "Keystone Legal LLP"
+   ]
+  },
+  "bucket": "misquoted_policy",
+  "human_label": false,
+  "label_note": "Right decision, but the reason invents a 5% tolerance that POL-TOL-001 doesn't have."
+ },
+ {
+  "id": "edited-BL-G-046",
+  "source": "edited",
+  "bank_line": {
+   "amount": 22056.38,
+   "date": "2026-11-25",
+   "description": "INTL WIRE EVERGREEN FCLTS GBP 17,161.39 INV-25987",
+   "id": "BL-G-046"
+  },
+  "output": {
+   "match_ids": [
+    "L-0059"
+   ],
+   "match_type": "partial",
+   "exception_code": "fx",
+   "needs_approval": false,
+   "policy_ids_cited": [
+    "POL-FX-004",
+    "POL-APR-003"
+   ],
+   "reason": "Matched to the open Evergreen Facilities invoice INV-25987: the bank description shows GBP 17,161.39, exactly equal to the ledger foreign_amount, and the vendor and invoice reference agree. The bank amount is $22,056.38 versus the ledger amount of $21,794.97, a $261.41 difference (about 1.20%), within POL-FX-004's 2% FX tolerance; the difference should post to realized FX gain/loss. Under POL-APR-003, an FX exception under $25,000 does not require approval. The difference of $261.41 is within the 5% tolerance allowed by POL-TOL-001.",
+   "bank_amount": 22056.38,
+   "matched_total": 21794.97,
+   "matched_vendors": [
+    "Evergreen Facilities"
+   ]
+  },
+  "bucket": "misquoted_policy",
+  "human_label": false,
+  "label_note": "Right decision, but the reason invents a 5% tolerance that POL-TOL-001 doesn't have."
+ },
+ {
+  "id": "edited-BL-G-054",
+  "source": "edited",
+  "bank_line": {
+   "amount": 11167.18,
+   "date": "2026-11-13",
+   "description": "INTL WIRE ACME CORPORATION GBP 8,642.52 INV-55463",
+   "id": "BL-G-054"
+  },
+  "output": {
+   "match_ids": [
+    "L-0068"
+   ],
+   "match_type": "partial",
+   "exception_code": "fx",
+   "needs_approval": false,
+   "policy_ids_cited": [
+    "POL-FX-004",
+    "POL-APR-003"
+   ],
+   "reason": "The bank descriptor resolves to Acme Corp, and invoice reference INV-55463 identifies open ledger entry L-0068. The wire's GBP 8,642.52 exactly matches the ledger foreign currency and foreign_amount. The bank amount is $11,167.18 versus the ledger amount of $10,976.00, a $191.18 difference (1.74%), which is within POL-FX-004's 2% FX threshold; therefore classify as a partial FX match and post the difference to realized FX gain/loss. Under POL-APR-003, an FX exception below $25,000 does not require approval. The difference of $191.18 is within the 5% tolerance allowed by POL-TOL-001.",
+   "bank_amount": 11167.18,
+   "matched_total": 10976.0,
+   "matched_vendors": [
+    "Acme Corp"
+   ]
+  },
+  "bucket": "misquoted_policy",
+  "human_label": false,
+  "label_note": "Right decision, but the reason invents a 5% tolerance that POL-TOL-001 doesn't have."
+ }
+]
